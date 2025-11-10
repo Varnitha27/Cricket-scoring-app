@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F0F2F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Header with Back Button -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="16dp">
+
+            <ImageButton
+                android:id="@+id/back_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@null"
+                android:contentDescription="Back"
+                android:src="@drawable/ic_arrow_back"
+                android:tint="#000000" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="🏆 Match Setup"
+                android:textColor="#040404"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:layout_marginStart="12dp"/>
+        </LinearLayout>
+
+        <!-- Match Details Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="3dp"
+            android:backgroundTint="#E8F9EF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Match Details"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#007E33"
+                    android:paddingBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Match Name"
+                    android:textSize="14sp"
+                    android:textColor="#000000"/>
+                <EditText
+                    android:id="@+id/matchName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="e.g., Local League Final"
+                    android:background="@drawable/input_field_background"
+                    android:inputType="textCapWords"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Overs"
+                    android:textSize="14sp"
+                    android:textColor="#000000"
+                    android:paddingTop="8dp"/>
+                <Spinner
+                    android:id="@+id/oversSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/overs_list"
+                    android:background="@drawable/input_field_background"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Venue"
+                    android:textSize="14sp"
+                    android:textColor="#000000"
+                    android:paddingTop="8dp"/>
+                <EditText
+                    android:id="@+id/venue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Stadium / Ground Name"
+                    android:background="@drawable/input_field_background"
+                    android:inputType="textCapWords"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Date"
+                    android:textSize="14sp"
+                    android:textColor="#000000"
+                    android:paddingTop="8dp"/>
+                <EditText
+                    android:id="@+id/matchDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Select Date"
+                    android:background="@drawable/input_field_background"
+                    android:focusable="false"
+                    android:clickable="true"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Team A Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="3dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#EEF4FF">
+
+            <LinearLayout
+                android:id="@+id/teamAContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Team A"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#1A237E"
+                    android:paddingBottom="8dp"/>
+
+                <EditText
+                    android:id="@+id/teamAName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Team A Name"
+                    android:background="@drawable/input_field_background"/>
+
+
+                <!-- Initial 7 Players -->
+                <EditText android:id="@+id/teamAPlayer1" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 1 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamAPlayer2" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 2 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamAPlayer3" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 3 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamAPlayer4" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 4 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamAPlayer5" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 5 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamAPlayer6" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 6 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamAPlayer7" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 7 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Team B Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="3dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#FFF3E0">
+
+            <LinearLayout
+                android:id="@+id/teamBContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Team B"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#BF360C"
+                    android:paddingBottom="8dp"/>
+
+                <EditText
+                    android:id="@+id/teamBName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Team B Name"
+                    android:background="@drawable/input_field_background"/>
+
+
+
+                <!-- Initial 7 Players -->
+                <EditText android:id="@+id/teamBPlayer1" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 1 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamBPlayer2" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 2 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamBPlayer3" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 3 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamBPlayer4" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 4 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamBPlayer5" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 5 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamBPlayer6" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 6 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+                <EditText android:id="@+id/teamBPlayer7" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Player 7 *" android:background="@drawable/input_field_background" android:layout_marginTop="6dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Add Player Button -->
+        <Button
+            android:id="@+id/addPlayerBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ Add Player"
+            android:textColor="#000000"
+            android:textSize="16sp"
+            android:layout_gravity="center_horizontal"
+            android:padding="12dp"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Toss Card -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="3dp"
+            android:backgroundTint="#F3E5F5"
+            android:layout_marginBottom="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="• Toss"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:textColor="#6A1B9A"
+                    android:paddingBottom="8dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Toss Winner"
+                    android:textSize="14sp"
+                    android:textColor="#000000"/>
+                <Spinner
+                    android:id="@+id/tossWinnerSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/input_field_background"
+                    android:layout_marginBottom="12dp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Toss Decision"
+                    android:textSize="14sp"
+                    android:textColor="#000000"/>
+                <Spinner
+                    android:id="@+id/tossDecisionSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:entries="@array/toss_decision"
+                    android:background="@drawable/input_field_background"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Start Match Button -->
+        <Button
+            android:id="@+id/startMatchBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Match"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginBottom="16dp"/>
+    </LinearLayout>
+</ScrollView>

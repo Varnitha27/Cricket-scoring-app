@@ -1,0 +1,164 @@
+<resources>
+    <string name="app_name">livescoreapp</string>
+
+    <!-- Getting Started Section -->
+    <string name="getting_started">Getting Started</string>
+    <string name="step1_title">1. Create a New Match</string>
+    <string name="step1_desc">Tap Start New Match and fill in details like team names, players, overs, venue, and toss info.</string>
+    <string name="step2_title">2. Select Opening Players</string>
+    <string name="step2_desc">Choose opening batsmen (striker &amp; non-striker) and the bowler to start the match.</string>
+    <string name="step3_title">3. Live Scoring</string>
+    <string name="step3_desc">Use scoring buttons to record runs, wickets, and extras. The app automatically handles overs, strike rotation, and stats.</string>
+    <string name="step4_title">4. Complete the Match</string>
+    <string name="step4_desc">After both innings, view the match result, save it to history, or share with others.</string>
+
+    <!-- Scoring Tips Section -->
+    <string name="scoring_tips">Scoring Tips</string>
+    <string name="tip1">• Use number buttons (0-6) for regular runs</string>
+    <string name="tip2">• Boundaries: Tap 4 or 6 to update scores and stats</string>
+    <string name="tip3">• Extras: Use Wide, No Ball, Bye, Leg Bye</string>
+    <string name="tip4">• Wickets: Tap Wicket to record dismissals</string>
+    <string name="pro_tip_title">Pro Tip:</string>
+    <string name="pro_tip1">• Always double-check player names before starting.</string>
+    <string name="pro_tip2">• Use the undo button for accidental entries.</string>
+
+    <!-- Match Strategy Section -->
+    <string name="match_strategy">Match Strategy</string>
+    <string name="strategy1">• Plan your batting order wisely</string>
+    <string name="strategy2">• Track bowler stats to decide your best batsmen</string>
+    <string name="strategy3">• Use fielding and bowling tactics effectively</string>
+
+    <!-- Tips & Tricks Section -->
+    <string name="tips_tricks">Tips &amp; Tricks</string>
+    <string name="trick1">• Keep the app updated for latest features</string>
+    <string name="trick2">• Use headphones to follow live commentary if available</string>
+    <string name="trick3">• Regularly review match stats for improvement</string>
+
+    <!-- Terms of Service -->
+    <string name="terms_of_service_title">Terms of Service</string>
+    <string name="terms_of_service_intro">
+        By using SmartCric, you agree to these terms and conditions. You are responsible for your actions within the app.
+    </string>
+    <string name="terms_point_1">1. You must use the app responsibly and not for any illegal purposes.</string>
+    <string name="terms_point_2">2. We reserve the right to modify these terms at any time.</string>
+    <string name="terms_point_3">3. Users are responsible for maintaining the confidentiality of their account details.</string>
+    <string name="terms_point_4">4. Unauthorized access or misuse of the app is strictly prohibited.</string>
+    <string name="terms_point_5">5. We are not liable for any data loss or damage resulting from use of the app.</string>
+    <string name="terms_point_6">6. Users agree to comply with all applicable local and international laws.</string>
+    <string name="terms_point_7">7. By continuing to use the app, you accept any updates or modifications to the terms.</string>
+
+    <!-- Privacy Policy -->
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_intro">
+        Your privacy is important to us. We collect minimal data necessary for app functionality.
+    </string>
+    <string name="privacy_point_1">1. Match data is stored locally on your device and not shared without consent.</string>
+    <string name="privacy_point_2">2. We may use anonymized data to improve app features and performance.</string>
+    <string name="privacy_point_3">3. Personal information like email or phone numbers is never shared with third parties.</string>
+    <string name="privacy_point_4">4. We implement reasonable security measures to protect user data.</string>
+    <string name="privacy_point_5">5. Users may request deletion of their data at any time via app support.</string>
+    <string name="privacy_point_6">6. We do not track users outside the app or sell personal information.</string>
+    <string name="privacy_point_7">7. By using the app, you consent to this Privacy Policy and any future updates.</string>
+
+    <!-- Disclaimer -->
+    <string name="disclaimer_title">Disclaimer</string>
+    <string name="disclaimer_point_1">
+        SmartCric is intended for recreational purposes only. We do not guarantee the accuracy of match results or statistics.
+    </string>
+    <string name="disclaimer_point_2">
+        The app is not responsible for any decisions made based on the information provided.
+    </string>
+    <string name="disclaimer_point_3">Use at your own discretion. Users are responsible for their own actions.</string>
+    <string name="disclaimer_point_4">We are not liable for any losses, damages, or injuries resulting from use of the app.</string>
+    <string name="disclaimer_point_5">All content is provided as is without warranties of any kind.</string>
+    <string name="disclaimer_point_6">By using SmartCric, you agree to this disclaimer and acknowledge the limitations of the app.</string>
+
+
+        <!-- FAQ Questions -->
+        <string name="faq_q1_question">How do I start a new match?</string>
+        <string name="faq_q2_question">Can I edit player details during a match?</string>
+        <string name="faq_q3_question">How do I score extras like wides and no-balls?</string>
+        <string name="faq_q4_question">Can I undo the last ball?</string>
+        <string name="faq_q5_question">How do I save a match?</string>
+        <string name="faq_q6_question">Can I share match results?</string>
+        <string name="faq_q7_question">Can I resume a match after closing the app?</string>
+        <string name="faq_q8_question">Can I view match statistics after completion?</string>
+        <string name="faq_q9_question">Does the app support multiple formats (T20, ODI, Test)?</string>
+
+        <!-- FAQ Answers -->
+        <string name="faq_q1_answer">Tap Start New Match from the home screen and fill in the match details.</string>
+        <string name="faq_q2_answer">Yes, you can. Navigate to the players screen to make changes.</string>
+        <string name="faq_q3_answer">During live scoring, use the Wide, No Ball, Bye, and Leg Bye buttons.</string>
+        <string name="faq_q4_answer">Yes, the app provides an undo feature for the last action.</string>
+        <string name="faq_q5_answer">Matches are automatically saved to your device as you score.</string>
+        <string name="faq_q6_answer">Yes, you can share match results through the apps sharing options.</string>
+        <string name="faq_q7_answer">Yes, matches in progress are automatically saved and can be resumed from the home screen.</string>
+        <string name="faq_q8_answer">Yes, after the match ends, you can view detailed statistics including runs, wickets, overs, and player performances.</string>
+        <string name="faq_q9_answer">Yes, you can select the match format when creating a new match. The scoring rules adjust accordingly.</string>
+
+    <string name="contact_title">Get in Touch</string>
+    <string name="help_support_icon_desc">Help and Support</string>
+    <string name="email_support">Email Support</string>
+    <string name="email_address">support@smartcric.com</string>
+    <string name="phone_support">Phone Support</string>
+    <string name="phone_number">+91 9870543876</string>
+    <string name="email_icon_desc">Email icon</string>
+    <string name="phone_icon_desc">Phone icon</string>
+    <string name="create_account_title">Create Account</string>
+    <string name="create_account_subtitle">Get started with your free SmartCric account</string>
+    <string name="step_indicator_fill_details">Fill in your details</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="full_name_hint">Enter your full name</string>
+    <string name="email_address_label">Email Address</string>
+    <string name="email_address_hint">Enter your email</string>
+    <string name="password_label">Password</string>
+    <string name="password_hint">Create a strong password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="confirm_password_hint">Confirm your password</string>
+    <string name="terms_agreement_text">I agree to the Terms of Service and Privacy Policy</string>
+    <string name="button_create_account">Create Account</string>
+    <string name="already_have_account">Already have an account? \u0020</string>
+    <string name="sign_in_here">Sign in here</string>
+    <string name="footer_text">Join thousands of cricket enthusiasts using SmartCric</string>
+    <string name="person_icon_desc">Person Icon</string>
+
+    <string name="lock_icon_desc">Lock Icon</string>
+    <string name="visibility_icon_desc">Toggle Password Visibility</string>
+    <string name="terms_checkbox_desc">Terms and Privacy Policy Checkbox</string>
+    <string name="profile_icon_desc">Profile image</string>
+    <string name="welcome_title">Welcome back user!</string>
+    <string name="welcome_subtitle">Ready to score some cricket?</string>
+    <string name="settings_icon_desc">Settings button</string>
+    <string name="history_icon_desc">History button</string>
+    <string name="logout_icon_desc">Logout button</string>
+    <string name="quick_actions_title">Quick Actions</string>
+    <string name="start_match_icon_desc">Start new match icon</string>
+    <string name="start_new_match_title">Start New Match</string>
+    <string name="start_new_match_subtitle">Record a score for a new game.</string>
+    <string name="match_history_icon_desc">Match history icon</string>
+    <string name="match_history_title">Match History</string>
+    <string name="match_history_subtitle">View and filter all your past matches.</string>
+    <string name="recent_matches_title">Recent Matches</string>
+    <string name="trophy_icon_desc">Trophy icon</string>
+    <string name="no_matches_title">No Matches Recorded</string>
+    <string name="no_matches_subtitle">Looks like you haven\'t played a match yet. Start your first one now!</string>
+    <string-array name="overs_list">
+        <item>5</item>
+        <item>10</item>
+        <item>20</item>
+        <item>50</item>
+    </string-array>
+
+    <string-array name="team_spinner_list">
+        <item>Team A</item>
+        <item>Team B</item>
+    </string-array>
+
+    <string-array name="toss_decision_list">
+        <item>Bat</item>
+        <item>Bowl</item>
+    </string-array>
+
+
+
+</resources>

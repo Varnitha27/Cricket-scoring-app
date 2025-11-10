@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Theme Colors -->
+    <color name="colorPrimary">#2E7D32</color>
+    <color name="colorPrimaryDark">#1B5E20</color>
+    <color name="colorAccent">#FF4081</color>
+
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#808080</color>
+    <color name="green">#4CAF50</color>
+    <color name="blue">#2196F3</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#333333</color>
+    <color name="text_medium">#666666</color>
+    <color name="dark_grey_text">#555555</color>
+    <color name="gray_text_dark">#757575</color>
+    <color name="gray_text_light">#A0A0A0</color>
+
+    <!-- Background Colors -->
+    <color name="background_light">#F9FAFB</color>
+    <color name="layout_background">#F0F4F8</color>
+    <color name="background_gray">#F7F8F9</color>
+    <color name="app_background">#F7FAFA</color>
+    <color name="gray_light_button">#F5F5F5</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_green_start">#26A69A</color>
+    <color name="gradient_green_end">#00796B</color>
+
+    <!-- Tag & Card Colors -->
+    <color name="light_green_tag_background">#E8F5E9</color>
+    <color name="card_stroke">#E0E0E0</color>
+    <color name="divider_gray">#E0E0E0</color>
+    <color name="card_stroke_and_divider">#E0E0E0</color>
+    <color name="button_outline">#E0E0E0</color>
+
+    <!-- Icon Colors -->
+    <color name="gray_icon">#616161</color>
+    <color name="email_icon_color">#4CAF50</color>
+    <color name="phone_icon_color">#4CAF50</color>
+
+    <!-- Link Colors -->
+    <color name="link_color">#007BFF</color>
+
+    <!-- Primary Variant -->
+    <color name="primary_color">#1E88E5</color>
+    <color name="green_primary">#4CAF50</color>
+
+    <!-- Ball Background Colors -->
+    <color name="ball_four_bg">#4CAF50</color>
+    <color name="ball_six_bg">#8BC34A</color>
+    <color name="ball_wicket_bg">#FF5722</color>
+    <color name="ball_noball_bg">#9C27B0</color>
+    <color name="ball_bye_bg">#2196F3</color>
+    <color name="ball_legbye_bg">#673AB7</color>
+    <color name="ball_default_bg">#E0E0E0</color>
+
+    <!-- Scoring Button Colors -->
+    <color name="scoring_button_default_bg">#ECEFF1</color>
+    <color name="scoring_button_green_bg">#4CAF50</color>
+    <color name="scoring_button_orange_bg">#FF9800</color>
+    <color name="scoring_button_purple_bg">#9C27B0</color>
+    <color name="scoring_button_blue_bg">#2196F3</color>
+
+    <!-- Wicket Section Colors -->
+    <color name="wicket_section_border">#F48FB1</color>
+    <color name="wicket_section_bg">#FFF8FB</color>
+    <color name="confirm_wicket_bg">#F50057</color>
+    <color name="cancel_wicket_text">#E91E63</color>
+
+    <!-- Bottom Button Colors -->
+    <color name="undo_button_bg">#FFCA28</color>
+    <color name="undo_button_text">#6D4C41</color>
+    <color name="end_innings_bg">#78909C</color>
+
+    <!-- Extra Button Colors -->
+    <color name="btn_upload_background">#4CAF50</color>
+    <color name="btn_green_background">#4CAF50</color>
+    <color name="btn_red_background">#F44336</color>
+
+    <!-- Tab Colors -->
+    <color name="default_tab_text_color">#808080</color>
+    <color name="default_tab_background">@android:color/transparent</color>
+    <color name="selected_tab_text_color">#000000</color>
+    <color name="selected_tab_background">#d3e6d1</color>
+
+    <!-- Extra UI Colors -->
+    <color name="edittext_background_fill">#F7F8F9</color>
+    <color name="smart_cric_green">#388E3C</color>
+</resources>
